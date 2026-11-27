@@ -1,0 +1,29 @@
+{
+  "name": "Happy Time（过关版） · 主题闯关",
+  "short_name": "Happy Time（过关版）",
+  "description": "Happy Time 过关版 · 一关一个主题，离线可玩",
+  "lang": "zh-CN",
+  "start_url": "./?sharecode=QG7PTKYIOB",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eafaf3",
+  "theme_color": "#f92263",
+  "icons": [
+    {
+      "src": "./icon-192.png?sharecode=QG7PTKYIOB",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./apple-touch-icon.png?sharecode=QG7PTKYIOB",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ]
+}
